@@ -17,6 +17,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           echo "=== UC không liên kết FEAT (FoodGo) ==="
-          gh issue list --label "use-case" --state open \
+          gh issue list --repo "${{ github.repository }}" --label "use-case" --state open \
             --json number,title,body \
             --jq '.[] | select((.body // "") | test("FEAT ID:\\s*FEAT-\\d+") | not) | "UC #\(.number): \(.title)"'

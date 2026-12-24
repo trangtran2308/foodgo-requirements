@@ -30,3 +30,8 @@
 ### Workflows tự động (`.github/workflows/`)
 - `check-traceability.yml`: Kiểm tra hàng tuần các UC chưa liên kết FEAT cha.
 - `cicd-ai-rm-pipeline.yml`: Pipeline CI/CD + AI phân loại issue mới, cập nhật trạng thái khi test pass và tự tạo bug issue khi test fail.
+
+### Liên kết nhanh
+- [Kanban Board](https://github.com/users/trangtran2308/projects/2)
+- [Issues](https://github.com/trangtran2308/foodgo-requirements/issues)
+- [Actions CI/CD](https://github.com/trangtran2308/foodgo-requirements/actions)
