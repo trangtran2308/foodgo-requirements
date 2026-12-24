@@ -1,0 +1,32 @@
+[
+  {
+    "number": 101,
+    "title": "[BUG] Crash màn hình thanh toán trên Android 14",
+    "labels": [{ "name": "bug" }, { "name": "P0-Critical" }],
+    "assignees": [{ "login": "an-dev" }]
+  },
+  {
+    "number": 102,
+    "title": "[BUG] Không áp được mã giảm giá khi đặt đơn",
+    "labels": [{ "name": "bug" }, { "name": "P1-High" }],
+    "assignees": [{ "login": "an-dev" }]
+  },
+  {
+    "number": 103,
+    "title": "[SUPL] Tối ưu tốc độ tải thực đơn <= 1s",
+    "labels": [{ "name": "non-functional" }, { "name": "FURPS-P" }],
+    "assignees": [{ "login": "binh-be" }]
+  },
+  {
+    "number": 104,
+    "title": "[UC] Khách hàng lọc quán ăn theo khoảng cách",
+    "labels": [{ "name": "use-case" }, { "name": "P1-High" }],
+    "assignees": [{ "login": "chi-fe" }]
+  },
+  {
+    "number": 105,
+    "title": "[UC] Hiển thị trạng thái đơn hàng trên trang chủ",
+    "labels": [{ "name": "use-case" }, { "name": "P2-Medium" }],
+    "assignees": [{ "login": "chi-fe" }]
+  }
+]
