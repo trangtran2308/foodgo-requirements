@@ -1,0 +1,25 @@
+[
+  { "name": "feature", "color": "0E8A16", "description": "FEAT — Tính năng sản phẩm" },
+  { "name": "use-case", "color": "1D76DB", "description": "UC — Ca sử dụng" },
+  { "name": "non-functional", "color": "F9D0C4", "description": "SUPL — Yêu cầu phi chức năng" },
+  { "name": "bug", "color": "D73A4A", "description": "Bug report" },
+
+  { "name": "NEED-01", "color": "0B2E59", "description": "Đặt món và thanh toán nhanh" },
+  { "name": "NEED-02", "color": "0B2E59", "description": "Theo dõi giao hàng minh bạch" },
+
+  { "name": "P0-Critical", "color": "B60205", "description": "Must-have, blocker" },
+  { "name": "P1-High", "color": "D93F0B", "description": "Must-have" },
+  { "name": "P2-Medium", "color": "FBCA04", "description": "Should-have" },
+  { "name": "P3-Low", "color": "0E8A16", "description": "Could-have" },
+
+  { "name": "needs-analysis", "color": "5319E7", "description": "Cần BA phân tích" },
+  { "name": "ready-for-dev", "color": "006B75", "description": "Sẵn sàng để dev code" },
+  { "name": "in-progress", "color": "FBCA04", "description": "Đang thực hiện" },
+  { "name": "blocked", "color": "D73A4A", "description": "Bị chặn bởi dependency" },
+
+  { "name": "FURPS-F", "color": "BFDADC", "description": "Functionality" },
+  { "name": "FURPS-U", "color": "BFDADC", "description": "Usability" },
+  { "name": "FURPS-R", "color": "BFDADC", "description": "Reliability" },
+  { "name": "FURPS-P", "color": "BFDADC", "description": "Performance" },
+  { "name": "FURPS-S", "color": "BFDADC", "description": "Supportability" }
+]
