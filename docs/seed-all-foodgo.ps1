@@ -48,7 +48,7 @@ foreach ($label in $labels) {
 }
 Write-Host "   Đã tạo xong $($labels.Count) labels."
 
-$existingIssues = (Invoke-Gh issue list --repo $Repo --state all --limit 100 --json number,title) | ConvertFrom-Json
+$existingIssues = (Invoke-Gh issue list --repo $Repo --state all --limit 100 --json "number,title") | ConvertFrom-Json
 if ($existingIssues.Count -gt 0) {
     Write-Host "Repo đã có $($existingIssues.Count) issues — bỏ qua bước seed." -ForegroundColor Yellow
     exit 0
