@@ -1,4 +1,4 @@
-# Script khởi tạo Labels cho repo GitHub foodgo-requirements
+﻿# Script khởi tạo Labels cho repo GitHub foodgo-requirements
 # Yêu cầu: Đã cài `gh` CLI và chạy `gh auth login`.
 # Cách chạy:
 #   .\docs\setup-foodgo.ps1 -Repo "OWNER/foodgo-requirements"
